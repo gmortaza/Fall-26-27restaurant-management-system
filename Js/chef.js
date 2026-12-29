@@ -18,7 +18,7 @@ function clearErrors(ids) {
   }
 }
 
-// chef.html + chef-orders.html (Filter Orders)
+
 function checkFilter() {
   let status = document.getElementById("status").value;
   let date = document.getElementById("order_date").value;
@@ -37,7 +37,7 @@ function checkFilter() {
   return true;
 }
 
-// chef_stock.html (Update Food Stock)
+
 function checkStock() {
   let food = document.getElementById("food_name").value;
   let stock = document.getElementById("stock").value;
