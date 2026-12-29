@@ -35,9 +35,7 @@
             <p>Total orders: <span id="totalOrders">0</span> | Pending orders: <span id="pendingOrders">0</span></p>
         </div>
 
-        <!-- ============================================================
-         FEATURE 1: MENU & MY ORDERS  (Create, Read, Update, Delete, Search)
-         ============================================================ -->
+    
         <section id="menu" class="section">
             <h2>Menu &amp; My Orders</h2>
 
@@ -68,7 +66,7 @@
 
             <h4 id="menuTitle">All Items</h4>
             <div id="menuGrid" style="display:flex; flex-wrap:wrap; gap:15px;">
-                <!-- food cards are built by renderMenu() in customer.js -->
+              
             </div>
 
 
@@ -155,7 +153,7 @@
             <h3>My Orders</h3>
             <p>Only <b>Pending</b> orders can be edited or cancelled.</p>
             <input type="text" id="orderSearch" placeholder="Search by item, type, payment or status..."
-                onkeyup="renderOrders()">
+            >
 
             <table border="1" id="ordersTable">
                 <thead>
@@ -172,7 +170,7 @@
                     </tr>
                 </thead>
                 <tbody id="ordersTableBody">
-                    <!-- rows are built by renderOrders() in customer.js -->
+            
                 </tbody>
             </table>
             <p id="ordersMessage"></p>
@@ -196,7 +194,7 @@
                     </tr>
                 </thead>
                 <tbody id="cartTableBody">
-                    <!-- rows are built by renderCart() in customer.js -->
+                
                 </tbody>
             </table>
 

@@ -55,14 +55,6 @@ function validateLogin() {
     showError("password", "Wrong email or password.");
     return false;
   }
-  if (foundUser.status === "Pending") {
-    alert("Your account is waiting for admin approval.");
-    return false;
-  }
-  if (foundUser.status === "Blocked") {
-    alert("This account is blocked.");
-    return false;
-  }
   let form = document.getElementById("login");
   switch (foundUser.role) {
     case "Admin":
