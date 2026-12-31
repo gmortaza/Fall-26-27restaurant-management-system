@@ -45,19 +45,6 @@ switch ($action) {
     case "search":
         $admin->search();
         exit;
-
-    case "customer":
-        require __DIR__ . "/views/rms/customer.php";
-        exit;
-
-    case "chef":
-        require __DIR__ . "/views/rms/chef.php";
-        exit;
-
-    case "delivery":
-        require __DIR__ . "/views/rms/delivery.php";
-        exit;
-
     case "home":
         require __DIR__ . "/views/rms/index.php";
         exit;
@@ -65,4 +52,5 @@ switch ($action) {
     default:
         showErrorPage(404, "Page not found", "Invalid action requested.");
 }
+
 
