@@ -1,5 +1,4 @@
 <?php
-
 function getMenu(string $role): array
 {
     switch (strtolower(trim($role))) {
@@ -22,13 +21,11 @@ function dashboardPage(string $role): string
 {
     return array_key_first(getMenu($role)) ?? "login";
 }
-
 function redirect(string $action): void
 {
     header("Location: index.php?action=" . $action);
     exit;
 }
-
 function showErrorPage(int $status, string $heading, string $text): void
 {
     http_response_code($status);
@@ -42,7 +39,6 @@ function showErrorPage(int $status, string $heading, string $text): void
     }
     exit;
 }
-
 function currentPage(): string
 {
     $action = $_GET["action"] ?? "login";
