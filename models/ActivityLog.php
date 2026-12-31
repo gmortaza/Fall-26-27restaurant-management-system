@@ -36,7 +36,6 @@ class ActivityLog
 
         fclose($fp);
     }
-
     public function latest(int $n): array
     {
         if ($n <= 0 || !is_file($this->file)) {

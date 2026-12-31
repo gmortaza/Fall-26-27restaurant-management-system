@@ -30,7 +30,6 @@ class order
             $types .= "s";
             $params[] = $orderDate;
         }
-
         if ($where) {
             $sql .= " WHERE " . implode(" AND ", $where);
         }

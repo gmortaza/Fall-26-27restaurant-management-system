@@ -31,7 +31,6 @@ class food
         $st->bind_param("ssiii", $name, $category, $price, $stock, $available);
         return $st->execute();
     }
-
     public function delete(int $id): bool
     {
         $st = $this->conn->prepare("DELETE FROM foods WHERE id = ?");
