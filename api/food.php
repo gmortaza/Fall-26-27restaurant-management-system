@@ -22,5 +22,4 @@ if ($search !== '') {
         fn($item) => str_contains(strtolower((string) ($item['name'] ?? '')), $search)
     ));
 }
-
 json_response(['ok' => true, 'data' => $foods]);
