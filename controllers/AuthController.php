@@ -12,7 +12,6 @@ class AuthController
         $this->users = new user($conn);
         $this->log   = new ActivityLog();
     }
-
     public function login(): void
     {
         $errors = [];
@@ -89,7 +88,6 @@ class AuthController
         $email = "";
         require __DIR__ . "/../views/auth/login.php";
     }
-
     public function logout(): void
     {
         if (isset($_SESSION["user"])) {

@@ -18,17 +18,14 @@ function startSession(): void
     ]);
     session_start();
 }
-
 function isLoggedIn(): bool
 {
     return isset($_SESSION["user_id"]);
 }
-
 function currentUserId(): int
 {
     return (int) ($_SESSION["user_id"] ?? 0);
 }
-
 function loginUser(array $user): void
 {
     session_regenerate_id(true);
@@ -47,7 +44,6 @@ function loginUser(array $user): void
     ];
     $_SESSION["csrf"]    = bin2hex(random_bytes(32));
 }
-
 function logoutUser(): void
 {
     $_SESSION = [];
@@ -65,7 +61,6 @@ function logoutUser(): void
     startSession();
     session_regenerate_id(true);
 }
-
 function currentUser(): ?array
 {
     if (!isLoggedIn()) {

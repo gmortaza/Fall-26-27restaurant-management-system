@@ -3,7 +3,6 @@ $configPath = __DIR__ . "/config.php";
 if (is_file($configPath)) {
     require_once $configPath;
 }
-
 function getConnection(): mysqli
 {
     static $conn = null;

@@ -16,7 +16,6 @@ class user
         $row = $st->get_result()->fetch_assoc();
         return $row ?: null;
     }
-
     public function findByEmail(string $email): ?array
     {
         $st = $this->conn->prepare("SELECT * FROM users WHERE email = ? LIMIT 1");
@@ -25,7 +24,6 @@ class user
         $row = $st->get_result()->fetch_assoc();
         return $row ?: null;
     }
-
     public function check(string $email, string $password): ?array
     {
         $user = $this->findByEmail($email);
@@ -39,7 +37,6 @@ class user
         }
         return null;
     }
-
     public function create(string $name, string $email, string $password, string $phone, string $address = "", string $role = "customer"): bool
     {
         $hash = password_hash($password, PASSWORD_DEFAULT);

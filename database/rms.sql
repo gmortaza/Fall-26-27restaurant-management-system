@@ -37,7 +37,6 @@ CREATE TABLE foods (
   image VARCHAR(255),
   FOREIGN KEY (category_id) REFERENCES categories(id)
 );
-
 CREATE TABLE orders (
   food VARCHAR(100),
   quantity INT NOT NULL DEFAULT 1,
@@ -82,7 +81,6 @@ CREATE TABLE reservations (
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (customer_id) REFERENCES users(id)
 );
-
 CREATE TABLE deliveries (
   id INT AUTO_INCREMENT PRIMARY KEY,
   order_id INT NOT NULL,
@@ -108,7 +106,6 @@ CREATE TABLE delivery_records (
   FOREIGN KEY (rider_id) REFERENCES users(id),
   FOREIGN KEY (order_id) REFERENCES orders(id)
 );
-
 CREATE TABLE cash_deposits (
   id INT AUTO_INCREMENT PRIMARY KEY,
   rider_id INT NOT NULL,

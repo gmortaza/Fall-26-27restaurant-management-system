@@ -23,7 +23,6 @@ function dashboardPage(string $role): string
 {
     return array_key_first(getMenu($role)) ?? "login";
 }
-
 function redirect(string $action): void
 {
     header("Location: index.php?action=" . $action);

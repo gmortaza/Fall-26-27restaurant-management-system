@@ -33,7 +33,6 @@ class sales
         $st->execute();
         return $st->get_result()->fetch_all(MYSQLI_ASSOC);
     }
-
     public function totalOrders(string $from = '', string $to = ''): int
     {
         $sql = "SELECT COUNT(*) FROM orders";
@@ -62,7 +61,6 @@ class sales
         $row = $st->get_result()->fetch_row();
         return (int) ($row[0] ?? 0);
     }
-
     public function summary(string $from = '', string $to = ''): array
     {
         $rows = $this->report($from, $to);

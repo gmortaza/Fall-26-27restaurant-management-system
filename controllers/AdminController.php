@@ -45,7 +45,6 @@ class AdminController
         unset($_SESSION["message"]);
         require __DIR__ . "/../views/rms/admin.php";
     }
-
     public function saveFood(): void
     {
         [$data, $errors] = $this->validate($_POST);
@@ -68,7 +67,6 @@ class AdminController
         $column = strtolower($_GET["search_by"] ?? "");
         echo json_encode($this->users->search($column, trim($_GET["search_text"] ?? "")));
     }
-
     private function validate(array $in): array
     {
         $d = [
