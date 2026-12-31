@@ -1,21 +1,18 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     font-size: 17px;
     background: linear-gradient(135deg, #f3e3c3a4 0%, #e8d3a8d0 100%);
 }
-
 h1,
 h2,
 h3 {
     margin: 0 0 15px;
     font-weight: normal;
 }
-
 nav {
     position: sticky;
     top: 0;
@@ -25,7 +22,6 @@ nav {
     background: #0e366df9;
     padding: 16px 20px;
 }
-
 nav a {
     color: white;
     text-decoration: none;
