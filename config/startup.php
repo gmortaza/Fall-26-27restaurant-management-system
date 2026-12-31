@@ -38,6 +38,5 @@ function handleError(Throwable $error): void
     exit;
 }
 set_exception_handler("handleError");
-
 startSession();
 
