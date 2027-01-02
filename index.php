@@ -12,6 +12,7 @@ require_once __DIR__ . "/helpers/navigation.php";
 require_once __DIR__ . "/helpers/session.php";
 require_once __DIR__ . "/controllers/AuthController.php";
 require_once __DIR__ . "/controllers/AdminController.php";
+require_once __DIR__ . "/controllers/CustomerController.php";
 
 startSession();
 
@@ -45,6 +46,11 @@ switch ($action) {
     case "search":
         $admin->search();
         exit;
+
+    case "customer":             customerMenu();        exit;
+    case "customer_cart":        customerCart();        exit;
+    case "customer_tracking":    customerTracking();    exit;
+    case "customer_reservation": customerReservation(); exit;
     case "home":
         require __DIR__ . "/views/rms/index.php";
         exit;
